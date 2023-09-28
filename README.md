@@ -1,0 +1,13 @@
+Project Title: ivolunteers
+Video Demo URL: https://youtu.be/4PZsY2ZuTH8
+Description:
+
+ivolunteers is a web app that allows students looking to do charity work easily link up with charities that need help.
+
+This site allows charity organisations (beneficiaries) to post short listings on the site, which includes a description of the kind of help needed,
+location, commitment duration etc. One should leave a contact address in the description field so as to allow students to contact you.
+It allows beneficiaries to de-llist their listings once they don't need help anymore, or to re-list old listings if the need arises.
+
+As a student, one can see all active listings by all organisations. There's also a search bar that allows student to search for keywords in the description, so as to narrow down the list of organisations to volunteer at based on one's interests.
+
+I used a bootstrap template for the aesthetics of the sites, and implemented the logic behind the site using python and sqlite3. The website is hosted using the FLASK module. 

@@ -1,0 +1,60 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="static/bootstrap.css">
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+            <div class="container-fluid">
+              <a class="navbar-brand" href="/student">iVolunteers</a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor01" aria-controls="navbarColor01" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarColor01">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/logout">Log Out</a>
+                      </li>
+                </ul>
+              </div>
+            </div>
+          </nav>
+          <h2 style="text-align:center;">Welcome to iVolunteers!</h2>
+          <h6 style="text-align:center;">This is the student site!!</h6>
+          <br>
+          <br>
+          <h4 style="text-align:center;">Volunteering Oppurtunities</h4>
+          <br>
+          <table class="table table-hover">
+            <thead>
+              <tr>
+                <th scope="col">Description</th>
+                <th scope="col">Commitment Duration (months)</th>
+                <th scope="col">Commitment Hours Per Month</th>
+                <th scope="col">Location</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for index in range(active_listings|length) %}
+              <tr class="table-active">
+                <th scope="row">{{active_listings[index]["description"]}}</th>
+                <td>{{active_listings[index]["duration"]}}</td>
+                <td>{{active_listings[index]["commitment"]}}</td>
+                <td>{{active_listings[index]["location"]}}</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+          <br>
+          <br>
+          <form action="/student" method="post">
+            <fieldset>
+              <div class="form-group">
+                <label for="search" class="form-label mt-4">Search</label>
+                <input autocomplete="off" class="form-control" id="search" name="search" placeholder="Search based on description">
+              </div>
+            </fieldset>
+            <br>
+            <button class="btn btn-primary" type="submit">Search</button>
+        </form>
+    </body>
+</html>
